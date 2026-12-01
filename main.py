@@ -3,7 +3,9 @@
 
 Writes one line, the funniest excuse for skipping a meeting, to
 /output/entry.txt. Deterministic: same bytes on every run.
-Rev2: a new concept, not a tweak of rev1.
+Rev2 rewrite: whole file rewritten in one session so every line
+traces to the builder session that wrote it. No trailing newline
+in the output file: the entry is exactly 98 characters.
 """
 
 import os
