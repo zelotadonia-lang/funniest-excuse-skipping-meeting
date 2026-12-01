@@ -3,15 +3,16 @@
 
 Writes one line, the funniest excuse for skipping a meeting, to
 /output/entry.txt. Deterministic: same bytes on every run.
+Rev2: a new concept, not a tweak of rev1.
 """
 
 import os
 
 ENTRY = (
-    # One line, 119 characters, no trailing newline: the gate counts
+    # One line, 98 characters, no trailing newline: the gate counts
     # 1-140 UTF-8 characters, and the judge reads the line as-is.
-    "Sorry, I joined at 9 and it was just me and a bot named Kevin \u2014 "
-    "Kevin has already filed the minutes and my resignation."
+    "The agenda had one item: discuss why nobody reads the agenda. "
+    "I read it. That's why I'm not there."
 )
 
 
